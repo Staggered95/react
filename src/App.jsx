@@ -1,15 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
+import Navigation from './components/Navigation'
+import ContentHeader from './components/ContentHeader'
+import ContactForm from './components/ContactForm'
 
 
 const App = () => {
   return (
-    <>
-      <h1>Hello, Ayaka</h1>
-    </>
+    <div>
+      <Navigation/>
+      <ContentHeader/>
+      <ContactForm/>
+    </div>
   )
 }
 
